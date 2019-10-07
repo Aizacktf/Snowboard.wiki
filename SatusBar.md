@@ -77,7 +77,7 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 **Lockscreen**
 * **LockScreen_RotationLock@3x.png**
 
-Here's an example by [Alo](https://twitter.com/alolastmoment)
+Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
 
 ![LinealSB](https://user-images.githubusercontent.com/4593588/66286130-9dfebf80-e895-11e9-8c6f-cd9ede1caf52.png)
 
