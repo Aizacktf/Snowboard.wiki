@@ -18,3 +18,6 @@ All files need to be placed inside **CustomTheme.theme/ANEMPageDots**
 * **Spotlight_Current@3x.png**
 * **Spotlight_Pages@3x.png**
 ---
+Here's a preview made by [Buufjuiced](https://twitter.com/buufjuiced?lang=en):
+
+![3](https://user-images.githubusercontent.com/4593588/66338904-a98ace80-e907-11e9-8ffd-2635e0dd9a12.png)
