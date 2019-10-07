@@ -10,7 +10,7 @@ The badge can be any size, but the recommended size is 60x60 or smaller.
 * **SBBadgeBG@3x.png**
 
 
-To customize the inside of the badges, you need to add an **Info.plist** to **CustomTheme.theme**
+To customize the inside of the badges, you need to add an **Info.plist** inside **CustomTheme.theme**
 
 Here's a template:
 
