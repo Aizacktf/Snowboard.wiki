@@ -12,7 +12,7 @@ The recommended size for iPhone X/XR/XS is **812x150**
 * **SBDock-896h@3x.png**
 * **SBDockBG@3x.png**
 ---
-For the dock to theme correctly, you need to add an **Info.plist** to **CustomTheme.theme**
+For the dock to theme correctly, you need to add an **Info.plist** inside **CustomTheme.theme**
 
 Here's a template and a theme preview made by [Buufjuiced](https://twitter.com/buufjuiced?lang=en):
 
