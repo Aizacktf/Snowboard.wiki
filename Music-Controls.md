@@ -1,4 +1,4 @@
-To theme the Music Controls you need to download "Snowboard UI Extension" from [Spark's Repo](https://www.sparkdev.me/repo)
+To theme the **Music Controls** you need to download "**Snowboard UI Extension**" from [Spark's Repo](https://www.sparkdev.me/repo)
 
 **Note:** the prefix @3x is used for Plus devices (iPhone Plus/X/XR/XS) and @2x for regular size devices (iPhone 5s/SE/6/7/8)
 
