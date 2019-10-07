@@ -4,4 +4,3 @@ Snowboard is faithful to the spirit of jailbreaking, and as an essential tool, i
 
 https://www.sparkdev.me/package/com.spark.snowboard
 
-![Picture](https://imgur.com/a/rO2ilZE)
