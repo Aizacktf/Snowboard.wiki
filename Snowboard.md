@@ -2,6 +2,6 @@ Snowboard is a lightweight spiritual successor to the legendary Winterboard them
 
 Snowboard is faithful to the spirit of jailbreaking, and as an essential tool, it is therefore available for free.
 
-[https://www.sparkdev.me/package/com.spark.snowboard](Snowboard depiction.)
+https://www.sparkdev.me/package/com.spark.snowboard
 
-![](https://imgur.com/a/rO2ilZE)
+![Picture](https://imgur.com/a/rO2ilZE)
