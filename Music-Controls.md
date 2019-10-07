@@ -19,6 +19,16 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.MediaCo
 
 ### Previous Button
 * **CC-Previous@3x.png**
+
+### Stop Button
+* **CC-Stop@3x.png**
+
+### Volume Indicators
+* **CC-Volume-Min@3x.png**
+* **CS-Volume-Min@3x.png**
+* **CC-Volume-Max@3x.png**
+* **CS-Volume-Max@3x.png**
+
 ----------------------------------------------------------------------------------------------------
 
 ### Apple Music
