@@ -4,7 +4,7 @@ To theme the StatusBar you need to download "Snowboard StatusBar Extension" from
 
 **Note:** the prefix @3x is used for Plus devices (iPhone Plus/X/XR/XS) and @2x for regular size devices (iPhone 5s/SE/6/7/8)
 
-# Let's get started.
+## Let's get started.
 
 All files need to be placed inside **CustomTheme.theme/UIImages**
 
@@ -76,6 +76,8 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 
 **Lockscreen**
 * **LockScreen_RotationLock@3x.png**
+
+----------------------------------------------------------------------------------------------------
 
 Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
 
