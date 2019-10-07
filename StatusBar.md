@@ -34,6 +34,13 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 * **LockScreen_2_WifiBars@3x.png**
 * **LockScreen_3_WifiBars@3x.png**
 
+### Battery Icon
+* **Black_BatteryDrainingBG@3x.png** (This is the outline of the battery)
+* **Black_BatteryDrainingInsides@3x.png** (This is the inside of the battery)
+
+**Lockscreen**
+* **LockScreen_BatteryDrainingBG@3x.png**
+* **LockScreen_BatteryDrainingInsides@3x.png**
 
 ### Airplane Mode Icon
 * **Black_Airplane@3x.png**
@@ -82,4 +89,5 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
 
 ![LinealSB](https://user-images.githubusercontent.com/4593588/66286130-9dfebf80-e895-11e9-8c6f-cd9ede1caf52.png)
+![image](https://user-images.githubusercontent.com/4593588/66342038-1c974380-e90e-11e9-8a73-18ef33c21f66.png)
 
