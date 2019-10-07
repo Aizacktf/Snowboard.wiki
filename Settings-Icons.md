@@ -1,0 +1,93 @@
+To theme the **Settings Icons** you need to download "**Snowboard Settings Icons Extension**" from [Spark's Repo](https://www.sparkdev.me/repo)
+
+**Note:** the prefix @3x is used for Plus devices (iPhone Plus/X/XR/XS) and @2x for regular size devices (iPhone 5s/SE/6/7/8)
+
+The recommended size for devices that use @2x is **58x58** and for @3x is **87x87** but you can try any other sizes.
+
+## Let's get started.
+
+All files go inside these folders and you need to place those folders inside **CustomTheme.theme/Bundles**
+
+* **com.apple.preferences**
+* **com.apple.preferences-framework**
+* **com.apple.preferences-ui-framework**
+
+### Icons
+* **AirplaneMode@3x.png**
+* **AppStore@3x.png**
+* **BatteryUsage@3x.png**
+* **Bluetooth@3x.png**
+* **Calendar@3x.png**
+* **Camera@3x.png**
+* **Carrier@3x.png**
+* **CarrierSettings@3x.png**
+* **CellularData@3x.png**
+* **Compass@3x.png**
+* **ControlCenter@3x.png**
+* **Contacts@3x.png**
+* **Display@3x.png**
+* **DND@3x.png**
+* **FacebookSettings@3x.png**
+* **FaceID@3x.png**
+* **FaceTime@3x.png**
+* **Files@3x.png**
+* **FindMyiPhone@3x.png**
+* **FlickrSettings@3x.png**
+* **GameCenter@3x.png**
+* **General@3x.png**
+* **Health@3x.png**
+* **iBooks@3x.png**
+* **iCloud@3x.png**
+* **iTunes@3x.png**
+* **KeychainSync@3x.png**
+* **Location@3x.png**
+* **Mail@3x.png**
+* **Maps@3x.png**
+* **Measure@3x.png**
+* **Messages@3x.png**
+* **Microphone@3x.png**
+* **mobileNotes@3x.png**
+* **Motion@3x.png**
+* **Music@3x.png**
+* **News@3x.png**
+* **Notes@3x.png**
+* **NotificationCenter@3x.png**
+* **Passcode@3x.png**
+* **PearlID-D22@3x.png**
+* **PersonalHotspot@3x.pn**
+* **Phone@3x.png**
+* **Photos@3x.png**
+* **Privacy@3x.png**
+* **Reminders@3x.png**
+* **Safari@3x.png**
+* **ScreenTime@3x.png**
+* **Siri@3x.png**
+* **SOS@3x.png**
+* **Sounds@3x.png**
+* **TencentWeiboSettings@3x.png**
+* **TouchID@3x.png**
+* **TVApp@3x.png**
+* **Twitter@3x.png**
+* **Victoria@3x.png**
+* **Video@3x.png**
+* **VideoSubscriber@3x.png**
+* **VimeoSettings@3x.png**
+* **VoiceMemos@3x.png**
+* **VPN@3x.png**  (Currently not working, Sparkdev is looking for a fix.)
+* **Wallet@3x.png**
+* **Wallpaper@3x.png**
+* **WiFi@3x.png**
+---
+
+Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
+
+![BS1](https://user-images.githubusercontent.com/4593588/66357094-2bdcb800-e933-11e9-8389-e0a645e7ff6a.png)
+
+
+
+
+
+
+
+
+
