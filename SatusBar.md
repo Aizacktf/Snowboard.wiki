@@ -1,1 +1,1 @@
-To theme the statusbar you need to download "Snowboard StatusBar Extension" from [Spark's Repo](https://www.sparkdev.me/)
+To theme the statusbar you need to download "Snowboard StatusBar Extension" from [Spark's Repo](https://www.sparkdev.me/repo)
