@@ -29,6 +29,13 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.MediaCo
 * **CC-Volume-Max@3x.png**
 * **CS-Volume-Max@3x.png**
 
+
+This one goes inside **CustomTheme.theme/Bundles/com.apple.MediaPlayer** and it only themes the volume slider in the Lockscreen
+
+### Volume Slider
+* **ControlCenter_Slider_Thumb@3x.png**
+
+
 ----------------------------------------------------------------------------------------------------
 
 ### Apple Music
