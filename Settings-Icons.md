@@ -8,9 +8,12 @@ The recommended size for devices that use @2x is **58x58** and for @3x is **87x8
 
 All files go inside these folders and you need to place those folders inside **CustomTheme.theme/Bundles**
 
+* **com.apple.preferences-ui-framework**
+
+This 2 are optional:
 * **com.apple.preferences**
 * **com.apple.preferences-framework**
-* **com.apple.preferences-ui-framework**
+
 
 ### Icons
 * **AirplaneMode@3x.png**
