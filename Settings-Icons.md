@@ -2,7 +2,7 @@ To theme the **Settings Icons** you need to download "**Snowboard Settings Icons
 
 **Note:** the prefix @3x is used for Plus devices (iPhone Plus/X/XR/XS) and @2x for regular size devices (iPhone 5s/SE/6/7/8)
 
-The recommended size for devices that use @2x is **58x58** and for @3x is **87x87** but you can try any other sizes.
+The recommended size for devices that use @2x is **58x58** and for @3x is **87x87** any larger size could cause issues.
 
 ## Let's get started.
 
