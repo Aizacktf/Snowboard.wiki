@@ -8,11 +8,14 @@ The recommended size for devices that use @2x is **58x58** and for @3x is **87x8
 
 All files go inside these folders and you need to place those folders inside **CustomTheme.theme/Bundles**
 
-* **com.apple.preferences-ui-framework**
+**iOS 10 and lower**
+> com.apple.preferences
 
-This 2 are optional:
-* **com.apple.preferences**
-* **com.apple.preferences-framework**
+**iOS 11**
+> com.apple.preferences-framework
+
+**iOS 12**
+> com.apple.preferences-ui-framework
 
 
 ### Icons
@@ -20,16 +23,18 @@ This 2 are optional:
 * **AppStore@3x.png**
 * **BatteryUsage@3x.png**
 * **Bluetooth@3x.png**
+* **BluetoothSharing@3x.png**
 * **Calendar@3x.png**
 * **Camera@3x.png**
 * **Carrier@3x.png**
 * **CarrierSettings@3x.png**
 * **CellularData@3x.png**
 * **Compass@3x.png**
-* **ControlCenter@3x.png**
 * **Contacts@3x.png**
+* **ControlCenter@3x.png**
 * **Display@3x.png**
 * **DND@3x.png**
+* **Ethernet@3x.png**
 * **FacebookSettings@3x.png**
 * **FaceID@3x.png**
 * **FaceTime@3x.png**
@@ -38,12 +43,16 @@ This 2 are optional:
 * **FlickrSettings@3x.png**
 * **GameCenter@3x.png**
 * **General@3x.png**
+* **General@3x~iphone.png**
 * **Health@3x.png**
+* **HomeData@3x.png**
 * **iBooks@3x.png**
 * **iCloud@3x.png**
 * **iTunes@3x.png**
 * **KeychainSync@3x.png**
 * **Location@3x.png**
+* **Location@3x~iphone.png**
+* **LocationActive@3x.png**
 * **Mail@3x.png**
 * **Maps@3x.png**
 * **Measure@3x.png**
@@ -53,8 +62,11 @@ This 2 are optional:
 * **Motion@3x.png**
 * **Music@3x.png**
 * **News@3x.png**
+* **Newsstand@3x.png**
+* **Newsstand-en@3x.png**
 * **Notes@3x.png**
 * **NotificationCenter@3x.png**
+* **NotificationCenter@3x~iphone.png**
 * **Passcode@3x.png**
 * **PearlID-D22@3x.png**
 * **PersonalHotspot@3x.pn**
@@ -67,6 +79,7 @@ This 2 are optional:
 * **Siri@3x.png**
 * **SOS@3x.png**
 * **Sounds@3x.png**
+* **SpeechRecognition@3x.png**
 * **TencentWeiboSettings@3x.png**
 * **TouchID@3x.png**
 * **TVApp@3x.png**
@@ -80,6 +93,17 @@ This 2 are optional:
 * **Wallet@3x.png**
 * **Wallpaper@3x.png**
 * **WiFi@3x.png**
+
+### Additional Settings icons:
+
+These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
+
+
+* **KeychainSync@3x.png*
+* **PasswordAutoFill@3x.png*
+
+
+
 ---
 
 Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
