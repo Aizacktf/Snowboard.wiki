@@ -99,8 +99,8 @@ All files go inside these folders and you need to place those folders inside **C
 These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
 
 
-* **KeychainSync@3x.png*
-* **PasswordAutoFill@3x.png*
+* **KeychainSync@3x.png**
+* **PasswordAutoFill@3x.png**
 
 
 
