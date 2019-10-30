@@ -8,5 +8,5 @@ Snowboard is faithful to the spirit of jailbreaking, and as an essential tool, i
 
 You can get it from [Spark's Repo](https://www.sparkdev.me/repo)
 
-![download](https://user-images.githubusercontent.com/4593588/66284700-ac95a880-e88e-11e9-9ce9-4f735e01cc8f.png)
+![download](https://i.ibb.co/QcXvJcV/Artboard-1-3x.png)
 
