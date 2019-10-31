@@ -26,4 +26,7 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.BackBoa
 
 **Note:** It can go up to **12** frames before it loops.
 
+---
+
+To increase the duration of the loop you can add **"RespringLoopDuration"** to your plist, the default value is set to 1 second.
 
