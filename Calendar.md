@@ -7,11 +7,11 @@ Calendar background will be placed in **CustomTheme.theme/IconBundles**
 > com.apple.mobilecal-large.png
 
 
+### Info.plist
+
 The Date and Day have to be themed inside the **info.plist**
 
-All files need to be placed inside **CustomTheme.theme**
-
-### Info.plist
+The info.plist file needs to be placed inside **CustomTheme.theme**
 
 CalendarIconDateSettings
 * This edits the number of the day
