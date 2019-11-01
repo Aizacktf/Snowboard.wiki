@@ -89,7 +89,7 @@ All files go inside these folders and you need to place those folders inside **C
 * **VideoSubscriber@3x.png**
 * **VimeoSettings@3x.png**
 * **VoiceMemos@3x.png**
-* **VPN@3x.png**  (Currently not working, Sparkdev is looking for a fix.)
+* **VPN@3x.png**
 * **Wallet@3x.png**
 * **Wallpaper@3x.png**
 * **WiFi@3x.png**
@@ -101,6 +101,10 @@ These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
 
 * **KeychainSync@3x.png**
 * **PasswordAutoFill@3x.png**
+
+
+This is located in **CustomTheme.theme/Bundles/com.apple.VPNPreferences**
+* **VPN@3x.png**
 
 
 
