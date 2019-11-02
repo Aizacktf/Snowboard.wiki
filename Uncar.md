@@ -57,6 +57,8 @@ Here is an example for the App Store:
 > com.apple.AppStore
 
 
+Your folder structure will look like this: **CustomTheme.theme/Bundles/com.apple.AppStore**
+
 ---
 
 Happy theming everyone :)
