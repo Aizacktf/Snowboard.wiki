@@ -18,7 +18,7 @@ Open Filza and find the app you want to theme
 
 Inside of the .app folder, you will find the Assets.car file
 
-Tap the i symbol next to the Assets.car file and copy the Parent Directory
+Tap the **i** symbol next to the Assets.car file and copy the Parent Directory
 
 
 Jump into your Terminal and run the command
