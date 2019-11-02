@@ -6,7 +6,7 @@ This will allow us to cardump Assets.car files which contain the images we need
 
 You will also need a Terminal like **New Term 2** or **Mobile Terminal**
 
-Filza is also required to locate the Assets.car files
+**Filza** or **iFile** is also required to locate the Assets.car files
 
 
 
