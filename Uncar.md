@@ -26,9 +26,9 @@ Jump into your Terminal and run the command
 **uncar /pathtodirectory /pathtodumpfolder
 
 
-* **pathtodirectory = The Parent Directory we just copied
+* **pathtodirectory = The Parent Directory we just copied**
 
-* **path todumpfolder = The path where we want to dump these images (Usually everyone just dumps them into /var/mobile/Documents)
+* **path todumpfolder = The path where we want to dump these images (Usually everyone just dumps them into /var/mobile/Documents)**
 
 
 Here is an example for the App Store:
