@@ -107,6 +107,17 @@ This is located in **CustomTheme.theme/Bundles/com.apple.VPNPreferences**
 * **VPN@3x.png**
 
 
+###Shuffle Tweak
+Shuffle icons are located in **CustomTheme.theme/Bundles/Folders/shuffle.bundle**
+* **bundle@3x.png** Preference Bundles
+* **dylib-disabled@3x** Disabled Dylibs
+* **dylib@3x.png** Package Dylibs
+* **package@3x.png** Debian Packages
+* **SettingsIcon@3x.png** System Apps
+* **source@3x.png** Apps
+* **tweak@3x.png** Tweaks
+
+
 
 ---
 
