@@ -33,5 +33,6 @@ Supply all of these and you will cover nearly all activity spinners - note that 
 ---
 
 Here's a theme preview:
+The one at the top is an 8 frame status bar spinner, the other is a 12 frame.
 
 ![spinners](https://github.com/jammytea/jammytea.github.io/blob/master/depictions/com.jammytea.colorspinners/screenshots/2.png?raw=true)
