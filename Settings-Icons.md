@@ -94,6 +94,11 @@ All files go inside these folders and you need to place those folders inside **C
 * **Wallpaper@3x.png**
 * **WiFi@3x.png**
 
+This themes the Badge Notification in Settings for **"Software Update"** These will also go in the above folders along with the other settings icons.
+* **UnreadBubble@2x.png** - (36x36)
+* **UnreadBubble@3x.png** - (72x72)
+
+
 ### Additional Settings icons:
 
 These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
