@@ -107,6 +107,13 @@ This is located in **CustomTheme.theme/Bundles/com.apple.VPNPreferences**
 * **VPN@3x.png**
 
 
+Home & Lockscreen icon in the Battery panel of the settings icon is located in **CustomTheme.theme/Bundles/com.apple.settings.BatteryUsageUI**
+* **HLS@3x.png**
+* **HLS2@3x.png**
+* **HLSipad@3x.png**
+* **HLSipad2@3x.png**
+
+
 ### Shuffle Tweak
 Shuffle icons are located in **CustomTheme.theme/Bundles/com.creaturecoding.shuffle**
 * **bundle@3x.png** Preference Bundles
