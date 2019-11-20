@@ -56,6 +56,7 @@ All files go inside these folders and you need to place those folders inside **C
 * **Mail@3x.png**
 * **Maps@3x.png**
 * **Measure@3x.png**
+* **MediaLibrary@3x**
 * **Messages@3x.png**
 * **Microphone@3x.png**
 * **mobileNotes@3x.png**
