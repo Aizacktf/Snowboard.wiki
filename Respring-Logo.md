@@ -7,21 +7,21 @@ To theme the **Respring Logo** you need to download "**Snowboard Respring Extens
 All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.BackBoardServices**
 
 ### Logo
-* **customlogo@3x.png** (Can be named whatever you like)
+* `customlogo@3x.png` (Can be named whatever you like)
 
 ### Animated Logo (GIF)
-* **customlogo.0@3x.png**
-* **customlogo.1@3x.png**
-* **customlogo.2@3x.png**
-* **customlogo.3@3x.png**
-* **customlogo.4@3x.png**
-* **customlogo.5@3x.png**
-* **customlogo.6@3x.png**
-* **customlogo.7@3x.png**
-* **customlogo.8@3x.png**
-* **customlogo.9@3x.png**
-* **customlogo.10@3x.png**
-* **customlogo.11@3x.png**
+* `customlogo.0@3x.png`
+* `customlogo.1@3x.png`
+* `customlogo.2@3x.png`
+* `customlogo.3@3x.png`
+* `customlogo.4@3x.png`
+* `customlogo.5@3x.png`
+* `customlogo.6@3x.png`
+* `customlogo.7@3x.png`
+* `customlogo.8@3x.png`
+* `customlogo.9@3x.png`
+* `customlogo.10@3x.png`
+* `customlogo.11@3x.png`
 
 
 **Note:** It can go up to **12** frames before it loops.
