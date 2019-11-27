@@ -15,7 +15,7 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 * `Black_3_Bars@3x.png`
 * `Black_4_Bars@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_0_Bars@3x.png`
 * `LockScreen_1_Bars@3x.png`
 * `LockScreen_2_Bars@3x.png`
@@ -28,7 +28,7 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 * `Black_2_WifiBars@3x.png`
 * `Black_3_WifiBars@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_0_WifiBars@3x.png`
 * `LockScreen_1_WifiBars@3x.png`
 * `LockScreen_2_WifiBars@3x.png`
@@ -38,50 +38,50 @@ All files need to be placed inside **CustomTheme.theme/UIImages**
 * `Black_BatteryDrainingBG@3x.png` (This is the outline of the battery)
 * `Black_BatteryDrainingInsides@3x.png` (This is the inside of the battery)
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_BatteryDrainingBG@3x.png`
 * `LockScreen_BatteryDrainingInsides@3x.png`
 
 ### Airplane Mode Icon
 * `Black_Airplane@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_Airplane@3x.png`
 
 ### Alarm Icon
 * `Black_Alarm@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_Alarm@3x.png`
 
 ### Bluetooth Headphones Icon
 * `Black_BTHeadphones@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_BTHeadphones@3x.png`
 
 ### Location Services Icon
 * `Black_Geofence@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_Geofence@3x.png`
 
 ### Location Services Icon in white Background
 * `Black_Location@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_Location@3x.png`
 
 ### Do not Disturb Icon
 * `Black_QuietMode@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_QuietMode@3x.png`
 
 ###  Rotation Lock Icon
 * `Black_RotationLock@3x.png`
 
-`Lockscreen`
+**Lockscreen**
 * `LockScreen_RotationLock@3x.png`
 
 ----------------------------------------------------------------------------------------------------
