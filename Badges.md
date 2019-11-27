@@ -7,7 +7,7 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.springb
 The badge can be any size, but the recommended size is 60x60 or smaller.
 
 ### Badge
-* **SBBadgeBG@3x.png**
+* `SBBadgeBG@3x.png`
 
 
 To customize the inside of the badges, you need to add an **Info.plist** inside **CustomTheme.theme**
