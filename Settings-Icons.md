@@ -96,8 +96,8 @@ All files go inside these folders and you need to place those folders inside **C
 * `WiFi@3x.png`
 
 This themes the Badge Notification in Settings for **"Software Update"** These will also go in the above folders along with the other settings icons.
-* **UnreadBubble@2x.png** - (36x36)
-* **UnreadBubble@3x.png** - (72x72)
+* `UnreadBubble@2x.png` - (36x36)
+* `UnreadBubble@3x.png` - (72x72)
 
 
 ### Additional Settings icons:
@@ -105,30 +105,30 @@ This themes the Badge Notification in Settings for **"Software Update"** These w
 These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
 
 
-* **KeychainSync@3x.png**
-* **PasswordAutoFill@3x.png**
+* `KeychainSync@3x.png`
+* `PasswordAutoFill@3x.png`
 
 
-This is located in **CustomTheme.theme/Bundles/com.apple.VPNPreferences**
-* **VPN@3x.png**
+This is located in `CustomTheme.theme/Bundles/com.apple.VPNPreferences`
+* `VPN@3x.png`
 
 
-Home & Lockscreen icon in the Battery panel of the settings icon is located in **CustomTheme.theme/Bundles/com.apple.settings.BatteryUsageUI**
-* **HLS@3x.png**
-* **HLS2@3x.png**
-* **HLSipad@3x.png**
-* **HLSipad2@3x.png**
+Home & Lockscreen icon in the Battery panel of the settings icon is located in `CustomTheme.theme/Bundles/com.apple.settings.BatteryUsageUI`
+* `HLS@3x.png`
+* `HLS2@3x.png`
+* `HLSipad@3x.png`
+* `HLSipad2@3x.png`
 
 
 ### Shuffle Tweak
-Shuffle icons are located in **CustomTheme.theme/Bundles/com.creaturecoding.shuffle**
-* **bundle@3x.png** Preference Bundles
-* **dylib-disabled@3x** Disabled Dylibs
-* **dylib@3x.png** Package Dylibs
-* **package@3x.png** Debian Packages
-* **SettingsIcon@3x.png** System Apps
-* **source@3x.png** Apps
-* **tweak@3x.png** Tweaks
+Shuffle icons are located in `CustomTheme.theme/Bundles/com.creaturecoding.shuffle`
+* `bundle@3x.png` Preference Bundles
+* `dylib-disabled@3x` Disabled Dylibs
+* `dylib@3x.png` Package Dylibs
+* `package@3x.png` Debian Packages
+* `SettingsIcon@3x.png` System Apps
+* `source@3x.png` Apps
+* `tweak@3x.png` Tweaks
 
 
 
@@ -137,7 +137,6 @@ Shuffle icons are located in **CustomTheme.theme/Bundles/com.creaturecoding.shuf
 Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
 
 ![BS1](https://user-images.githubusercontent.com/4593588/66357094-2bdcb800-e933-11e9-8389-e0a645e7ff6a.png)
-
 
 
 
