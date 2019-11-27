@@ -8,23 +8,23 @@ To add **Icon Effects** you need to download "**Snowboard Icon Effects Extension
 All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.mobileicons.framework**
 
 ### Icons
-* **AppIconMask@2x~iphone.png** (size 120x120)
-* **AppIconMask@3x~iphone.png** (size 180x180)
-* **AppIconMask@2x~ipad.png** (size 152x152)
+* `AppIconMask@2x~iphone.png` (size 120x120)
+* `AppIconMask@3x~iphone.png` (size 180x180)
+* `AppIconMask@2x~ipad.png` (size 152x152)
 
 ### Notification icons
-* **NotificationAppIconMask@2x.png** (size 40x40)
-* **NotificationAppIconMask@3x.png** (size 80x80)
+* `NotificationAppIconMask@2x.png` (size 40x40)
+* `NotificationAppIconMask@3x.png` (size 80x80)
 
 ### Spotlight icons
-* **SpotlightAppIconMask@2x.png** (size 80x80)
-* **SpotlightAppIconMask@3x.png** (size 87x87)
+* `SpotlightAppIconMask@2x.png` (size 80x80)
+* `SpotlightAppIconMask@3x.png` (size 87x87)
 
 ### Settings Icons
-* **TableIconMask@2x.png** (size 58x58)
-* **TableIconMask@3x.png** (87x87)
+* `TableIconMask@2x.png` (size 58x58)
+* `TableIconMask@3x.png` (87x87)
 
-To enable mask theming, you need to add an **Info.plist** inside **CustomTheme.theme**
+To enable mask theming, you need to add an `Info.plist` inside `CustomTheme.theme`
 
 Here's an example:
 ```xml
@@ -44,16 +44,16 @@ Here's an example:
 ---
 ## Icon Overlays and Shadows
 
-All files need to be placed inside **CustomTheme.theme/AnemoneEffects**
+All files need to be placed inside `CustomTheme.theme/AnemoneEffects`
 
 ### Overlays
 
-* **iPhoneOverlay@2x.png** (size 120x120)
-* **iPhoneOverlay@3x.png** (size 180x180)
+* `iPhoneOverlay@2x.png` (size 120x120)
+* `iPhoneOverlay@3x.png` (size 180x180)
 
 ### Shadows
-* **iPhoneShadow@2x.png** (size must be at least 120x120)
-* **iPhoneShadow@3x.png** (size must be at least 180x180)
+* `iPhoneShadow@2x.png` (size must be at least 120x120)
+* `iPhoneShadow@3x.png` (size must be at least 180x180)
 
 ---
 
