@@ -7,16 +7,16 @@ To theme the **Page Dots** you need to download "**Snowboard Page Dots Extension
 All files need to be placed inside **CustomTheme.theme/ANEMPageDots**
 
 ### Current Page Dots
-* **Dot_Current@3x.png**
-* **Dot_CurrentSB@3x.png**
+* `Dot_Current@3x.png`
+* `Dot_CurrentSB@3x.png`
 
 ### Springboard Page Dots
-* **Dot_Pages@3x.png**
-* **Dot_Pages@3x.png**
+* `Dot_Pages@3x.png`
+* `Dot_Pages@3x.png`
 
 ### Spotlight Page Dots
-* **Spotlight_Current@3x.png**
-* **Spotlight_Pages@3x.png**
+* `Spotlight_Current@3x.png`
+* `Spotlight_Pages@3x.png`
 ---
 Here's a theme preview made by [Buufjuiced](https://twitter.com/buufjuiced?lang=en):
 
