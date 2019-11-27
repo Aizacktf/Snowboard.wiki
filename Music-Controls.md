@@ -9,50 +9,50 @@ To theme the **Music Controls** you need to download "**Snowboard UI Extension**
 All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.MediaControls**
 
 ### Play Button
-* **CC-Play@3x.png**
+* `CC-Play@3x.png`
 
 ### Pause Button
-* **CC-Pause@3x.png**
+* `CC-Pause@3x.png`
 
 ### Next Button
-* **CC-Next@3x.png**
+* `CC-Next@3x.png`
 
 ### Previous Button
-* **CC-Previous@3x.png**
+* `CC-Previous@3x.png`
 
 ### Stop Button
-* **CC-Stop@3x.png**
+* `CC-Stop@3x.png`
 
 ### Volume Indicators
-* **CC-Volume-Min@3x.png**
-* **CS-Volume-Min@3x.png**
-* **CC-Volume-Max@3x.png**
-* **CS-Volume-Max@3x.png**
+* `CC-Volume-Min@3x.png`
+* `CS-Volume-Min@3x.png`
+* `CC-Volume-Max@3x.png`
+* `CS-Volume-Max@3x.png`
 
 
-This one goes inside **CustomTheme.theme/Bundles/com.apple.MediaPlayer** and it only themes the volume slider in the Lockscreen
+This one goes inside `CustomTheme.theme/Bundles/com.apple.MediaPlayer` and it only themes the volume slider in the Lockscreen
 
 ### Volume Slider
-* **ControlCenter_Slider_Thumb@3x.png**
+* `ControlCenter_Slider_Thumb@3x.png`
 
 
 ----------------------------------------------------------------------------------------------------
 
 ### Apple Music
 
-All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.Music**
+All files need to be placed inside `CustomTheme.theme/Bundles/com.apple.Music`
 
 ### Now Playing
-* **NowPlaying-Transport-Play@3x.png**
-* **NowPlaying-Transport-Pause@3x.png**
-* **NowPlaying-Transport-Next@3x.png**
-* **NowPlaying-Transport-Previous@3x.png**
+* `NowPlaying-Transport-Play@3x.png`
+* `NowPlaying-Transport-Pause@3x.png`
+* `NowPlaying-Transport-Next@3x.png`
+* `NowPlaying-Transport-Previous@3x.png`
 
 ### Mini Player
-* **MiniPlayer-Transport-Play@3x.png**
-* **MiniPlayer-Transport-Pause@3x.png**
-* **MiniPlayer-Transport-Next@3x.png**
-* **MiniPlayer-Transport-Previous@3x.png**
+* `MiniPlayer-Transport-Play@3x.png`
+* `MiniPlayer-Transport-Pause@3x.png`
+* `MiniPlayer-Transport-Next@3x.png`
+* `MiniPlayer-Transport-Previous@3x.png`
 ----------------------------------------------------------------------------------------------------
 
 Here's a theme preview made by [Alo](https://twitter.com/alolastmoment)
