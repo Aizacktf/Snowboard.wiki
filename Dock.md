@@ -9,8 +9,8 @@ All files need to be placed inside **CustomTheme.theme/Bundles/com.apple.springb
 The recommended size for iPhone X/XR/XS is **812x150**
 
 ### Dock
-* **SBDock-896h@3x.png**
-* **SBDockBG@3x.png**
+* `SBDock-896h@3x.png`
+* `SBDockBG@3x.png`
 ---
 For the dock to theme correctly, you need to add an **Info.plist** inside **CustomTheme.theme**
 
