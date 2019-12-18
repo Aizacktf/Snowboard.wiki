@@ -95,6 +95,36 @@ All files go inside these folders and you need to place those folders inside **C
 * `Wallpaper@3x.png`
 * `WiFi@3x.png`
 
+
+### iOS 13 Accessibility Settings
+All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccountSettings`
+* `AccessibilityShortcut@3x.png`
+* `AppleTV@3x.png`
+* `AssistiveTouch@3x.png`
+* `Audio@3x.png`
+* `Captions@3x.png`
+* `Command&Control@3x.png`
+* `Decriptions@3x.png`
+* `FaceID@3x.png`
+* `Guided Access@3x.png`
+* `Hearing Devices@3x.png`
+* `HomeButton@3x.png`
+* `Keyboards@3x.png`
+* `Magnifier@3x.png`
+* `Motion@3x.png`
+* `Pencil@3x.png`
+* `RTT@3x.png`
+* `SideButton@3x.png`
+* `Siri@3x.png`
+* `Speech@3x.png`
+* `SwitchControl@3x.png`
+* `Text Size@3x.png`
+* `TopButton@3x.png`
+* `Touch@3x.png`
+* `VoiceOver@3x.png`
+* `Zoom@3x.png`
+
+
 This themes the Badge Notification in Settings for **"Software Update"** These will also go in the above folders along with the other settings icons.
 * `UnreadBubble@2x.png` - (36x36)
 * `UnreadBubble@3x.png` - (72x72)
@@ -129,35 +159,6 @@ Shuffle icons are located in `CustomTheme.theme/Bundles/com.creaturecoding.shuff
 * `SettingsIcon@3x.png` System Apps
 * `source@3x.png` Apps
 * `tweak@3x.png` Tweaks
-
-
-### iOS 13 Accessibility Settings
-All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccountSettings`
-* `AccessibilityShortcut@3x.png`
-* `AppleTV@3x.png`
-* `AssistiveTouch@3x.png`
-* `Audio@3x.png`
-* `Captions@3x.png`
-* `Command&Control@3x.png`
-* `Decriptions@3x.png`
-* `FaceID@3x.png`
-* `Guided Access@3x.png`
-* `Hearing Devices@3x.png`
-* `HomeButton@3x.png`
-* `Keyboards@3x.png`
-* `Magnifier@3x.png`
-* `Motion@3x.png`
-* `Pencil@3x.png`
-* `RTT@3x.png`
-* `SideButton@3x.png`
-* `Siri@3x.png`
-* `Speech@3x.png`
-* `SwitchControl@3x.png`
-* `Text Size@3x.png`
-* `TopButton@3x.png`
-* `Touch@3x.png`
-* `VoiceOver@3x.png`
-* `Zoom@3x.png`
 
 ---
 
