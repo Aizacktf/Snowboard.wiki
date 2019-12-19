@@ -156,9 +156,8 @@ Shuffle icons are located in `CustomTheme.theme/Bundles/com.creaturecoding.shuff
 * `dylib-disabled@3x` Disabled Dylibs
 * `dylib@3x.png` Package Dylibs
 * `package@3x.png` Debian Packages
-* `SettingsIcon@3x.png` System Apps
-* `source@3x.png` Apps
 * `tweak@3x.png` Tweaks
+* The icons for System Apps and Apps are pulled in from the corresponding icons in the Springboard theme (ie /IconBundles/com.apple.AppStore-large.png and com.apple.Preferences-large.png)
 
 ---
 
