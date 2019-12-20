@@ -104,7 +104,7 @@ All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.t
 * `Audio@3x.png`
 * `Captions@3x.png`
 * `Command&Control@3x.png`
-* `Decriptions@3x.png`
+* `Descriptions@3x.png`
 * `FaceID@3x.png`
 * `Guided Access@3x.png`
 * `Hearing Devices@3x.png`
