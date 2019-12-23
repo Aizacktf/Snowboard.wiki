@@ -12,13 +12,15 @@ All files go inside these folders and you need to place those folders inside **C
 > com.apple.preferences
 
 **iOS 11**
-> com.apple.preferences-framework
+> com.apple.preferences-ui-framework
 
 **iOS 12 & 13**
-> com.apple.preferences-ui-framework
+> com.apple.preferences-framework
+
 
 
 ### Icons
+* `Accessibility@3x.png` - This is the Accessibility Shortcut found only in iOS 13
 * `AirplaneMode@3x.png`
 * `AppStore@3x.png`
 * `BatteryUsage@3x.png`
