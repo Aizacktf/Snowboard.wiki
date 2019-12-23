@@ -97,7 +97,7 @@ All files go inside these folders and you need to place those folders inside **C
 
 
 ### iOS 13 Accessibility Settings
-All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccountSettings`
+All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccessibilitySettings`
 * `AccessibilityShortcut@3x.png`
 * `AppleTV@3x.png`
 * `AssistiveTouch@3x.png`
