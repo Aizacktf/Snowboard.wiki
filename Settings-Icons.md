@@ -98,6 +98,8 @@ All files go inside these folders and you need to place those folders inside **C
 
 ### iOS 13 Accessibility Settings
 All of the Accessibility settings icons in iOS 13 can be found in `CustomTheme.theme/Bundles/com.apple.AccessibilitySettings`
+Snowboard UI extension is required to theme this section.
+Currently Snowboard UI Extension is privately available in Snowboard Discord.
 * `AccessibilityShortcut@3x.png`
 * `AppleTV@3x.png`
 * `AssistiveTouch@3x.png`
