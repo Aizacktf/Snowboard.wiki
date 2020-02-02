@@ -130,10 +130,14 @@ Currently Snowboard UI Extension is privately available in Snowboard Discord.
 
 ### iOS 13 iPad HomeScreen & Dock Settings Icon
 These get coded to **CustomTheme.theme/Bundles/com.apple.springboard**
-* `SpringBoardAppIconiPadDark@2x.png` - 152x152
-* `SpringBoardAppIconiPadLargeDark@2x.png` - 167x167
-* `SpringBoardAppIconiPadLight@2x.png` - 152x152
-* `SpringBoardAppIconiPadLargeLight@2x.png` - 152x152
+* `SpringBoardAppIconiPadDark@2x.png` - (152x152)
+* `SpringBoardAppIconiPadDark@3x.png` - (228x228)
+* `SpringBoardAppIconiPadLargeDark@2x.png` - (167x167)
+* `SpringBoardAppIconiPadLargeDark@3x.png` - (249x249)
+* `SpringBoardAppIconiPadLight@2x.png` - (152x152)
+* `SpringBoardAppIconiPadLight@3x.png` - (228x228)
+* `SpringBoardAppIconiPadLargeLight@2x.png` - (167x167)
+* `SpringBoardAppIconiPadLargeLight@3x.png` - (249x249)
 
 
 ### Unread Bubble
