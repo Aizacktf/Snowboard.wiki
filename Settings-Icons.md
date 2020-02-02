@@ -128,6 +128,11 @@ Currently Snowboard UI Extension is privately available in Snowboard Discord.
 * `VoiceOver@3x.png`
 * `Zoom@3x.png`
 
+### iOS 13 iPad HomeScreen & Dock Settings Icon
+* `SpringBoardAppIconiPadDark@2x.png` - 152x152
+* `SpringBoardAppIconiPadLargeDark@2x.png` - 167x167
+* `SpringBoardAppIconiPadLight@2x.png` - 152x152
+* `SpringBoardAppIconiPadLargeLight@2x.png` - 152x152
 
 This themes the Badge Notification in Settings for **"Software Update"** These will also go in the above folders along with the other settings icons.
 * `UnreadBubble@2x.png` - (36x36)
