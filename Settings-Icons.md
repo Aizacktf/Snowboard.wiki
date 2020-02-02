@@ -134,6 +134,8 @@ Currently Snowboard UI Extension is privately available in Snowboard Discord.
 * `SpringBoardAppIconiPadLight@2x.png` - 152x152
 * `SpringBoardAppIconiPadLargeLight@2x.png` - 152x152
 
+
+### Unread Bubble
 This themes the Badge Notification in Settings for **"Software Update"** These will also go in the above folders along with the other settings icons.
 * `UnreadBubble@2x.png` - (36x36)
 * `UnreadBubble@3x.png` - (72x72)
@@ -142,8 +144,6 @@ This themes the Badge Notification in Settings for **"Software Update"** These w
 ### Additional Settings icons:
 
 These are located in **CustomTheme.theme/Bundles/com.apple.AccountSettingsUI**
-
-
 * `KeychainSync@3x.png`
 * `PasswordAutoFill@3x.png`
 
